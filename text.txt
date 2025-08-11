@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Timberland Landscapes | Hard Landscaping Experts</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Timberland Landscapes</h1>
+      <p>Experts in Hard Landscaping</p>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>Timberland Landscapes is a local landscaping company specialising in hard landscaping solutions including paving, patios, decking, driveways, and garden design. We take pride in transforming outdoor spaces into functional and stylish areas built to last.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <ul class="services-list">
+        <li>Paving & Patios</li>
+        <li>Driveways (Block, Gravel, Resin)</li>
+        <li>Decking & Pergolas</li>
+        <li>Garden Walls & Brickwork</li>
+        <li>Fencing & Gates</li>
+        <li>Retaining Walls & Steps</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <h2>Project Gallery</h2>
+      <p>(Add project images here)</p>
+      <div class="gallery">
+        <!-- Example placeholders -->
+        <div class="gallery-item">Image 1</div>
+        <div class="gallery-item">Image 2</div>
+        <div class="gallery-item">Image 3</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <div class="container">
+      <h2>What Our Customers Say</h2>
+      <blockquote>
+        "Timberland Landscapes transformed our garden completely! Highly professional and excellent workmanship." – Jane D.
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Get in touch for a free quote:</p>
+      <ul>
+        <li>📞 Phone: 01234 567890</li>
+        <li>📧 Email: info@timberlandlandscapes.co.uk</li>
+        <li>📍 Location: Serving [Your Area Here]</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Timberland Landscapes. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
